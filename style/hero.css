@@ -1,32 +1,41 @@
 .hero h1 {
+  font-family: "Emilys Candy", serif;
+  font-weight: 400;
+  font-style: normal;
   margin-block-start: 0;
   margin-block-end: 0;
 }
+
 .hero {
   box-sizing: border-box;
   /* Full screen hero section */
   width: 100%;
   min-height: 100dvh;
-  background: #0033a0;
-  color: white;
+
+  color: rgb(9, 9, 9);
   font-family: Futura;
   font-weight: bold;
   font-size: 30px;
   text-align: center;
 }
+
 .hero a {
-  color: white;
-  text-decoration: underline;
-  text-decoration-color: #c6093b;
+  font-family: "Emilys Candy", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(9, 9, 9);
+  text-decoration: none;
 }
 
 /* A little "activation" to demonstrate JS is working in the template */
 .hero {
   transition: background 0.5s;
 }
+
 .hero.active {
   background: #c6093b;
 }
+
 .hero.active a {
   color: white;
   text-decoration-color: #0033a0;
@@ -44,5 +53,11 @@
   }
 }
 
-.hero h1 { font-size: clamp(2rem, 9vw, 5rem); overflow-wrap: anywhere; }
-.hero { padding: 2rem 1rem; }
+.hero h1 {
+  font-size: clamp(2rem, 9vw, 5rem);
+  overflow-wrap: anywhere;
+}
+
+.hero {
+  padding: 2rem 1rem;
+}
