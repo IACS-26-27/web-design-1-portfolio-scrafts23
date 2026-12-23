@@ -11,7 +11,7 @@ body {
   font-weight: 400;
   font-style: normal;
   /* reset default margins */
-  padding: 0;
+  padding: 5px;
   margin: 0;
   box-sizing: border-box;
 
@@ -31,15 +31,16 @@ p {
 }
 
 #vine {
-  width: 100dvw;
   padding: 0px;
-  margin: 0px;
+  padding: 0px;
+  stroke-width: 20px;
+  margin: -3px;
+  position: relative;
 }
 
 main {
   /* Make sure our content can scroll the hero away */
   min-height: 100dvh;
-  max-width: 35em;
   /* choose a width for text */
   line-height: 1.8;
   /* choose a line spacing */
@@ -50,7 +51,7 @@ main {
 }
 
 main {
-  padding: 1rem;
+  padding: 0rem;
   overflow-wrap: anywhere;
 }
 
@@ -67,4 +68,36 @@ a:focus-visible {
   .hero {
     transition: none;
   }
+}
+
+.link1 {
+  background-image: url(leaf.png);
+  background-size: cover;
+  position: absolute;
+  top: 15px;
+  left: 110px;
+  width: 182px;
+  height: 200px;
+  display: grid;
+  place-content: center;
+}
+
+.link2 {
+  background-image: url(leaf.png);
+  background-size: cover;
+  position: absolute;
+  top: 110px;
+  right: 615px;
+  width: 182px;
+  height: 200px;
+}
+
+.link3 {
+  background-image: url(leaf.png);
+  background-size: cover;
+  position: absolute;
+  top: 20px;
+  right: 100px;
+  width: 182px;
+  height: 200px;
 }
